@@ -147,3 +147,106 @@ configurable monitoring application using
 object-oriented programming and structured data storage.
 
 Developed as part of the SkillMe Python Virtual Internship.
+
+---
+
+## Week 3 – Website Uptime Monitoring with Requests
+
+### Overview
+
+In Week 3, the System Health Snapshot project was extended to include website availability monitoring, HTTP response time measurement, network exception handling, and historical uptime reporting.
+
+### Features Implemented
+
+- Website monitoring using the Python `requests` library.
+- Configurable website URLs, request timeouts, and response time thresholds.
+- HTTP status code detection.
+- Response time measurement in milliseconds.
+- OK, WARN, and FAIL status classification.
+- Exception handling for timeouts, connection errors, and other request failures.
+- Integration with existing system health checks.
+- Persistent website monitoring records using `uptime.csv`.
+- Website uptime percentage and average successful response time calculations.
+
+### Installation
+
+Install the required dependency:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Usage
+
+Run system health and website monitoring:
+
+```bash
+python main.py
+```
+
+View historical system health summary:
+
+```bash
+python main.py --summary
+```
+
+View website uptime report:
+
+```bash
+python main.py --report
+```
+
+### Website Status Classification
+
+| Status | Description |
+|---|---|
+| OK | Successful HTTP response within the configured response time threshold. |
+| WARN | Successful HTTP response exceeding the configured threshold. |
+| FAIL | Unsuccessful HTTP status code, timeout, or network error. |
+
+### New and Updated Files
+
+- `checks.py` – Added the WebsiteCheck subclass.
+- `config.json` – Added website URLs and monitoring thresholds.
+- `main.py` – Integrated website monitoring, CSV logging, and uptime reporting.
+- `requirements.txt` – Contains the required external dependency.
+- `test_requests.py` – Initial HTTP request testing script.
+- `uptime.csv` – Stores historical website monitoring results.
+
+### Testing and Validation
+
+- Tested successful HTTP requests.
+- Tested invalid website URLs.
+- Tested slow-response detection using a reduced response time threshold.
+- Tested network failure handling using a reduced timeout.
+- Verified CSV record accumulation.
+- Verified uptime percentage calculations.
+- Verified compatibility with previous system health monitoring features.
+
+### Uptime Calculation
+
+Uptime (%) = (Successful Checks / Total Checks) × 100
+
+Both OK and WARN statuses are considered successful checks because the website remains accessible.
+
+Average response time is calculated using successful requests only.
+
+Uptime represents recorded monitoring samples rather than continuous website availability. Historical records also include deliberately induced failures from functionality testing.
+
+### Skills Developed
+
+- HTTP requests and status codes
+- Network exception handling
+- Object-oriented programming
+- CSV file handling
+- JSON configuration management
+- Command-line interfaces
+- Performance measurement
+- Historical data analysis
+- Software testing and debugging
+
+### Internship
+
+Python Virtual Internship – SkillMe
+
+**Week 3: Website Uptime Checks with Requests**

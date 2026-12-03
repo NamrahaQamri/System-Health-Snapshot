@@ -5,5 +5,15 @@
     "folders": [
         "~/Downloads",
         "~/Documents"
+    ],
+    "timeout_seconds": 5,
+    "slow_response_ms": 2000,
+    "sites": [
+        "https://www.google.com",
+        "https://github.com",
+        "https://www.python.org",
+        "https://www.wikipedia.org",
+        "https://example.com",
+        "https://nonexistent-site.invalid"
     ]
 }

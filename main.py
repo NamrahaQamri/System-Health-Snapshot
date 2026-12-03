@@ -1,8 +1,9 @@
 import argparse
 import json
+import csv
 from pathlib import Path
 from datetime import datetime
-from checks import DiskSpaceCheck, FolderSizeCheck, LargeFileCheck
+from checks import DiskSpaceCheck, FolderSizeCheck, LargeFileCheck, WebsiteCheck
 from config import load_config
 
 COLORS = {
@@ -13,6 +14,32 @@ COLORS = {
 
 RESET = "\033[0m"
 
+def save_uptime(results):
+    uptime_path = Path(__file__).parent / "uptime.csv"
+
+    new_file = not uptime_path.exists() or uptime_path.stat().st_size == 0
+
+    with open(uptime_path, "a", newline="", encoding="utf-8") as file:
+        writer = csv.writer(file)
+
+        if new_file:
+            writer.writerow([
+                "timestamp",
+                "url",
+                "status_code",
+                "response_ms",
+                "status"
+            ])
+
+        for result in results:
+            if "url" in result:
+                writer.writerow([
+                    datetime.now().isoformat(timespec="seconds"),
+                    result["url"],
+                    result["status_code"],
+                    result["response_ms"],
+                    result["status"]
+                ])
 def save_history(results):
     history_path = Path(__file__).parent / "history.json"
 
@@ -65,6 +92,56 @@ def show_summary():
             reverse=True
         ):
             print(f"{name}: {count} failure(s)")
+def show_report():
+    uptime_path = Path(__file__).parent / "uptime.csv"
+
+    if not uptime_path.exists():
+        print("No uptime records available.")
+        return
+
+    sites = {}
+
+    with open(uptime_path, "r", encoding="utf-8") as file:
+        reader = csv.DictReader(file)
+
+        for row in reader:
+            url = row["url"]
+
+            if url not in sites:
+                sites[url] = {
+                    "total": 0,
+                    "successful": 0,
+                    "response_times": []
+                }
+
+            sites[url]["total"] += 1
+
+            if row["status"] in ("OK", "WARN"):
+                sites[url]["successful"] += 1
+
+                if row["response_ms"]:
+                    sites[url]["response_times"].append(
+                        float(row["response_ms"])
+                    )
+
+    print("===== WEBSITE UPTIME REPORT =====")
+    print()
+
+    for url, data in sites.items():
+        uptime = data["successful"] / data["total"] * 100
+        times = data["response_times"]
+
+        print(f"Website: {url}")
+        print(f"Total checks: {data['total']}")
+        print(f"Uptime: {uptime:.2f}%")
+
+        if times:
+            average = sum(times) / len(times)
+            print(f"Average response time: {average:.2f} ms")
+        else:
+            print("Average response time: N/A")
+
+        print()
 def main():
     settings = load_config()
 
@@ -81,6 +158,14 @@ def main():
             LargeFileCheck(folder, settings["max_file_mb"])
         )
 
+    for site in settings["sites"]:
+        checks.append(
+            WebsiteCheck(
+                site,
+                settings["timeout_seconds"],
+                settings["slow_response_ms"]
+            )
+        )
     print("===== SYSTEM HEALTH MONITOR =====")
     print()
 
@@ -97,12 +182,18 @@ def main():
 
     save_history(results)
     print("Results saved to history.json")
+    
+    save_uptime(results)
+    print("Website results saved to uptime.csv")
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--summary", action="store_true")
+    parser.add_argument("--report", action="store_true")
     args = parser.parse_args()
 
     if args.summary:
         show_summary()
+    elif args.report:
+        show_report()
     else:
         main()

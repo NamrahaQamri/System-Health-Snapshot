@@ -1,5 +1,7 @@
 import shutil
 from pathlib import Path
+import requests
+import time
 
 class Check:
     def __init__(self, name):
@@ -115,4 +117,59 @@ class LargeFileCheck(Check):
             "name": self.name,
             "status": status,
             "detail": f"{largest_file.name if largest_file else 'No non-empty files'} - {size_mb:.2f} MB"
+        }
+
+class WebsiteCheck(Check):
+    def __init__(self, url, timeout_seconds, slow_response_ms):
+        super().__init__(f"Website - {url}")
+        self.url = url
+        self.timeout_seconds = timeout_seconds
+        self.slow_response_ms = slow_response_ms
+
+    def run(self):
+        start = time.perf_counter()
+
+        status_code = None
+        response_ms = None
+
+        try:
+            response = requests.get(
+                self.url,
+                timeout=self.timeout_seconds
+            )
+
+            response_ms = round(
+                (time.perf_counter() - start) * 1000, 2
+            )
+
+            status_code = response.status_code
+
+            if not 200 <= status_code < 300:
+                status = "FAIL"
+            elif response_ms > self.slow_response_ms:
+                status = "WARN"
+            else:
+                status = "OK"
+
+            detail = f"HTTP {status_code} | {response_ms:.2f} ms"
+
+        except requests.exceptions.Timeout:
+            status = "FAIL"
+            detail = "Request timed out"
+
+        except requests.exceptions.ConnectionError:
+            status = "FAIL"
+            detail = "Connection error"
+
+        except requests.exceptions.RequestException:
+            status = "FAIL"
+            detail = "Request failed"
+
+        return {
+            "name": self.name,
+            "status": status,
+            "detail": detail,
+            "url": self.url,
+            "status_code": status_code,
+            "response_ms": response_ms
         }
