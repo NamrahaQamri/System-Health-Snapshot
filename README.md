@@ -77,3 +77,73 @@ Through this project, I gained practical experience with:
 ## Author
 
 Developed as a beginner Python project to explore system monitoring and automation.
+---
+
+## Week 2: Configurable Checks with Classes
+
+### Project Overview
+
+This milestone upgrades the System Health Snapshot
+project into a configurable, object-oriented system
+monitoring tool.
+
+### Features
+
+- Object-oriented programming using a base class
+  and three subclasses.
+- Disk space monitoring.
+- Folder size monitoring.
+- Largest file detection.
+- Configurable thresholds through JSON.
+- Colour-coded OK, WARN and FAIL statuses.
+- Timestamped history of the last 50 monitoring runs.
+- Summary of recorded system health failures.
+
+### Project Files
+
+- `checks.py` - Contains the monitoring classes.
+- `config.json` - Stores thresholds and folders.
+- `config.py` - Loads configuration settings.
+- `main.py` - Executes the monitoring program.
+- `history.json` - Stores previous monitoring results.
+- `monitor.py` - Original Week 1 implementation.
+
+### How to Run
+
+Run the system health monitor:
+
+```bash
+python main.py
+```
+
+View the recorded failure summary:
+
+```bash
+python main.py --summary
+```
+
+### Status Indicators
+
+- OK: System health is within acceptable limits.
+- WARN: A configured threshold has been crossed.
+- FAIL: A critical threshold has been crossed.
+
+### Technologies and Concepts Used
+
+- Python
+- Object-Oriented Programming (OOP)
+- Classes and Inheritance
+- JSON File Handling
+- Exception Handling
+- ANSI Colour Codes
+- Command-Line Arguments
+- File System Monitoring
+
+### Learning Outcomes
+
+Through this milestone, I learned how to transform
+a function-based Python script into a modular,
+configurable monitoring application using
+object-oriented programming and structured data storage.
+
+Developed as part of the SkillMe Python Virtual Internship.
