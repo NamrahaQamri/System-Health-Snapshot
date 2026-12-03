@@ -1,0 +1,152 @@
+[
+    {
+        "timestamp": "2026-12-03T12:59:03",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "14.41% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1548.75 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "VSCodeUserSetup-x64-1.148.0.exe - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleArchive.zip - 4460.44 MB"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-03T13:00:33",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "14.41% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1548.75 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "VSCodeUserSetup-x64-1.148.0.exe - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleArchive.zip - 4460.44 MB"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-03T13:04:03",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "14.41% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1548.75 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "VSCodeUserSetup-x64-1.148.0.exe - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleArchive.zip - 4460.44 MB"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-03T13:08:37",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "14.39% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1548.75 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "VSCodeUserSetup-x64-1.148.0.exe - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleArchive.zip - 4460.44 MB"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-03T13:17:16",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "14.44% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1548.75 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "VSCodeUserSetup-x64-1.148.0.exe - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleArchive.zip - 4460.44 MB"
+            }
+        ]
+    }
+]
