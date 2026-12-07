@@ -772,5 +772,1565 @@
                 "response_ms": null
             }
         ]
+    },
+    {
+        "timestamp": "2026-12-07T14:14:28",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 778.57 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 778.57
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 382.79 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 382.79
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 174.08 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 174.08
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 360.70 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 360.7
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 377.90 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 377.9
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:14:36",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.49% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 657.93 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 657.93
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 330.45 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 330.45
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 113.60 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 113.6
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 397.60 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 397.6
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 127.11 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 127.11
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:14:44",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.49% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 701.98 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 701.98
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 364.11 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 364.11
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 128.96 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 128.96
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 404.02 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 404.02
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 280.84 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 280.84
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:14:52",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 830.22 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 830.22
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 345.67 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 345.67
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 106.16 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 106.16
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 579.74 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 579.74
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 358.40 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 358.4
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:15:00",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 630.93 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 630.93
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 492.79 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 492.79
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 196.37 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 196.37
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 400.80 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 400.8
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 120.19 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 120.19
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:15:08",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 558.67 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 558.67
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 370.38 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 370.38
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 110.59 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 110.59
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 368.43 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 368.43
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 298.42 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 298.42
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:15:16",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 646.98 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 646.98
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 348.78 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 348.78
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 161.72 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 161.72
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 354.12 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 354.12
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 125.66 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 125.66
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:15:24",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 550.25 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 550.25
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 340.52 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 340.52
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 108.05 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 108.05
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 357.12 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 357.12
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 334.60 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 334.6
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:15:32",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 601.54 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 601.54
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 403.30 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 403.3
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 138.63 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 138.63
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 390.47 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 390.47
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 133.45 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 133.45
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:15:39",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 555.91 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 555.91
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 311.75 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 311.75
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 104.90 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 104.9
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 332.22 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 332.22
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 267.96 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 267.96
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:15:47",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 626.84 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 626.84
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 317.28 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 317.28
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 116.80 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 116.8
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 350.56 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 350.56
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 118.92 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 118.92
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:15:54",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 614.25 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 614.25
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 326.39 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 326.39
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 142.25 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 142.25
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 313.34 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 313.34
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 133.09 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 133.09
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:24:43",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.50% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 861.50 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 861.5
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 463.88 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 463.88
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 160.85 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 160.85
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 464.22 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 464.22
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 413.29 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 413.29
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:24:51",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.50% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 761.10 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 761.1
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 331.67 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 331.67
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 103.78 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 103.78
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 368.62 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 368.62
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 321.99 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 321.99
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:24:59",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.50% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 571.03 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 571.03
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 480.35 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 480.35
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 110.40 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 110.4
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 315.93 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 315.93
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 210.78 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 210.78
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:25:07",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.50% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 600.44 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 600.44
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 321.85 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 321.85
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 104.11 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 104.11
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 337.85 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 337.85
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 149.49 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 149.49
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:32:42",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.49% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 662.27 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 662.27
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 394.78 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 394.78
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 147.95 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 147.95
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 427.25 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 427.25
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 307.62 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 307.62
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T14:36:32",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.49% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 567.82 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 567.82
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 375.76 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 375.76
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 146.67 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 146.67
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 405.22 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 405.22
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 233.26 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 233.26
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T15:24:53",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 888.97 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 888.97
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 461.58 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 461.58
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 271.94 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 271.94
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 473.40 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 473.4
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 276.26 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 276.26
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-07T15:25:02",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "11.48% free storage"
+            },
+            {
+                "name": "Folder Size - ~/Downloads",
+                "status": "WARN",
+                "detail": "1515.94 MB"
+            },
+            {
+                "name": "Large File - ~/Downloads",
+                "status": "FAIL",
+                "detail": "SampleFile - 275.19 MB"
+            },
+            {
+                "name": "Folder Size - ~/Documents",
+                "status": "FAIL",
+                "detail": "6321.09 MB"
+            },
+            {
+                "name": "Large File - ~/Documents",
+                "status": "FAIL",
+                "detail": "SampleFile - 4460.44 MB"
+            },
+            {
+                "name": "Website - https://www.google.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 754.84 ms",
+                "url": "https://www.google.com",
+                "status_code": 200,
+                "response_ms": 754.84
+            },
+            {
+                "name": "Website - https://github.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 413.81 ms",
+                "url": "https://github.com",
+                "status_code": 200,
+                "response_ms": 413.81
+            },
+            {
+                "name": "Website - https://www.python.org",
+                "status": "OK",
+                "detail": "HTTP 200 | 231.32 ms",
+                "url": "https://www.python.org",
+                "status_code": 200,
+                "response_ms": 231.32
+            },
+            {
+                "name": "Website - https://www.wikipedia.org",
+                "status": "FAIL",
+                "detail": "HTTP 403 | 347.51 ms",
+                "url": "https://www.wikipedia.org",
+                "status_code": 403,
+                "response_ms": 347.51
+            },
+            {
+                "name": "Website - https://example.com",
+                "status": "OK",
+                "detail": "HTTP 200 | 249.11 ms",
+                "url": "https://example.com",
+                "status_code": 200,
+                "response_ms": 249.11
+            },
+            {
+                "name": "Website - https://nonexistent-site.invalid",
+                "status": "FAIL",
+                "detail": "Connection error",
+                "url": "https://nonexistent-site.invalid",
+                "status_code": null,
+                "response_ms": null
+            }
+        ]
     }
 ]

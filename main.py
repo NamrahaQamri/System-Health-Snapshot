@@ -1,10 +1,13 @@
 import argparse
 import json
 import csv
+import time
 from pathlib import Path
 from datetime import datetime
 from checks import DiskSpaceCheck, FolderSizeCheck, LargeFileCheck, WebsiteCheck
 from config import load_config
+from alerts import AlertTracker
+from dashboard import generate_dashboard
 
 COLORS = {
     "OK": "\033[92m",
@@ -142,7 +145,7 @@ def show_report():
             print("Average response time: N/A")
 
         print()
-def main():
+def main(tracker=None):
     settings = load_config()
 
     checks = [
@@ -174,6 +177,12 @@ def main():
     for check in checks:
         result = check.run()
         results.append(result)
+                
+        if tracker is not None:
+            message = tracker.update(result)
+
+            if message:
+                save_alert(message)
 
         color = COLORS.get(result["status"], RESET)
         print(f"{color}[{result['status']}] {result['name']}{RESET}")
@@ -185,15 +194,69 @@ def main():
     
     save_uptime(results)
     print("Website results saved to uptime.csv")
+    
+    generate_dashboard(results)
+    print("Dashboard updated: status.html")
+def save_alert(message):
+    alert_path = Path(__file__).parent / "alerts.log"
+
+    timestamp = datetime.now().isoformat(timespec="seconds")
+    entry = f"[{timestamp}] {message}"
+
+    if message.startswith("ALERT"):
+        color = COLORS["FAIL"]
+    else:
+        color = COLORS["OK"]
+
+    print(f"{color}{entry}{RESET}")
+
+    with open(alert_path, "a", encoding="utf-8") as file:
+        file.write(entry + "\n")
+def watch(every):
+    print("===== PYSENTINEL WATCH MODE =====")
+    print(f"Monitoring interval: {every} seconds")
+    print("Press Ctrl+C to stop monitoring.")
+    print()
+
+    round_number = 0
+    tracker = AlertTracker()
+
+    try:
+        while True:
+            round_number += 1
+
+            print(f"===== ROUND {round_number} =====")
+            print(datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
+            print()
+
+            main(tracker)
+
+            print(f"Next check in {every} seconds...")
+            print()
+
+            time.sleep(every)
+
+    except KeyboardInterrupt:
+        print()
+        print("Watch mode stopped successfully.")
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
+
+    parser.add_argument("mode", nargs="?", choices=["watch"])
+    parser.add_argument("--every", type=int, default=60)
     parser.add_argument("--summary", action="store_true")
     parser.add_argument("--report", action="store_true")
+
     args = parser.parse_args()
+
+    if args.every <= 0:
+        parser.error("--every must be greater than zero")
 
     if args.summary:
         show_summary()
     elif args.report:
         show_report()
+    elif args.mode == "watch":
+        watch(args.every)
     else:
         main()

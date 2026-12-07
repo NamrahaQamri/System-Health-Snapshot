@@ -250,3 +250,166 @@ Uptime represents recorded monitoring samples rather than continuous website ava
 Python Virtual Internship – SkillMe
 
 **Week 3: Website Uptime Checks with Requests**
+
+---
+
+## Week 4 – Scheduled Monitoring, Alerts and Tests
+
+### Overview
+
+In Week 4, PySentinel was extended into an automated monitoring application with scheduled checks, consecutive failure detection, persistent alert logging, an automatically refreshing HTML status dashboard, and automated software testing.
+
+### Features Implemented
+
+- Scheduled monitoring through watch mode.
+- Configurable monitoring intervals.
+- Graceful shutdown using Ctrl+C.
+- Consecutive failure tracking for individual checks.
+- Alerts after two consecutive failures.
+- Duplicate alert prevention.
+- Recovery notifications when failed checks return to OK.
+- Persistent alert logging in `alerts.log`.
+- Automatically generated HTML status dashboard.
+- Colour-coded monitoring statuses.
+- Automatic dashboard refresh every five seconds.
+- Configuration reloading during each monitoring round.
+- Automated testing using pytest and unittest.mock.
+
+### Installation
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Usage
+
+Run all monitoring checks once:
+
+```bash
+python main.py
+```
+
+Start scheduled monitoring with a 60-second delay between rounds:
+
+```bash
+python main.py watch --every 60
+```
+
+Start monitoring with a shorter interval for demonstration:
+
+```bash
+python main.py watch --every 5
+```
+
+Press Ctrl+C to stop watch mode safely.
+
+View system health summary:
+
+```bash
+python main.py --summary
+```
+
+View website uptime report:
+
+```bash
+python main.py --report
+```
+
+Open the HTML dashboard on Windows:
+
+```bash
+start status.html
+```
+
+### Configuration Options
+
+| Option | Description |
+|---|---|
+| min_free_percent | Minimum free disk space percentage |
+| max_folder_mb | Folder size threshold in MB |
+| max_file_mb | Large file size threshold in MB |
+| folders | Directories to monitor |
+| timeout_seconds | HTTP request connection/read timeout |
+| slow_response_ms | Slow website response threshold |
+| sites | Website URLs to monitor |
+| --every | Delay between monitoring rounds in seconds |
+
+### Alert System
+
+An alert is generated when a check fails twice consecutively. Duplicate alerts are suppressed while the alert remains active.
+
+When an alerted check returns to OK, a RECOVERED notification is generated.
+
+Alert messages are displayed in the terminal and appended to `alerts.log`.
+
+Failure counters are maintained throughout the current watch session.
+
+### HTML Status Dashboard
+
+The automatically generated `status.html` displays:
+
+- System health and website checks
+- Green OK statuses
+- Yellow WARN statuses
+- Red FAIL statuses
+- Last-checked timestamps
+
+The dashboard is regenerated after every completed monitoring round and refreshes in the browser every five seconds.
+
+### Automated Testing
+
+Run the automated tests:
+
+```bash
+python -m pytest test_monitor.py -v
+```
+
+| Test | Result |
+|---|---|
+| Disk threshold logic | PASSED |
+| Consecutive failure counter and recovery | PASSED |
+| Uptime report calculations | PASSED |
+| Mock website connection failure | PASSED |
+
+All four automated tests passed successfully.
+
+### New and Updated Files
+
+- `alerts.py` – Consecutive failure tracking and recovery detection.
+- `dashboard.py` – HTML status dashboard generation.
+- `main.py` – Scheduled monitoring and feature integration.
+- `alerts.log` – Persistent alert records.
+- `status.html` – Generated monitoring dashboard.
+- `test_monitor.py` – Automated software tests.
+- `requirements.txt` – Updated project dependencies.
+
+### Skills Developed
+
+- Scheduled task execution
+- Exception and interrupt handling
+- State management
+- Alerting and logging
+- HTML and CSS generation
+- Automated software testing
+- Mocking external dependencies
+- Software integration
+
+### Internship
+
+Python Virtual Internship – SkillMe
+
+**Week 4: Scheduled Monitoring, Alerts and Tests**
+
+### Week 4 – Project Screenshots
+
+#### Scheduled Monitoring and Alerts
+
+![Watch Mode and Alerts](Screenshots/watch_alerts.png)
+
+#### HTML Status Dashboard
+
+![PySentinel Dashboard](Screenshots/status_dashboard.png)
+
+#### Automated Test Results
+
+![Pytest Results](Screenshots/pytest_results.png)
